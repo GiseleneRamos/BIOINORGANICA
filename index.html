@@ -51,25 +51,21 @@
         <div class="cell-membrane-outer"></div><div class="cell-membrane-inner"></div><div class="cytoplasm-glow"></div><div class="cell-nucleus-bg"><span>NÚCLEO</span></div>
         <div class="organelle mitochondria-one"><i></i><b>MITOCONDRIA</b></div><div class="organelle mitochondria-two"><i></i></div><div class="organelle vesicle-one"><span>Fe</span></div><div class="organelle vesicle-two"><span>Cu</span></div>
         <div class="protein-cloud protein-a">SOD1</div><div class="protein-cloud protein-b">CCS</div><div class="cell-particles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="cell-path"><span>RUTA INTRACELULAR</span><i></i></div>
-        <div class="warning-beacon" id="warning-beacon"><i></i></div>
+        <div class="warning-beacon" id="warning-beacon"><i></i></div><div class="carried-copper" id="carried-copper" aria-hidden="true">Cu⁺</div>
         <div class="character mini-explorer" id="game-character" aria-label="Investigadora miniaturizada dentro de la célula"><div class="char-shadow"></div><div class="char-backpack"></div><div class="char-head"><div class="char-hair"></div><div class="char-face"><i></i><i></i></div></div><div class="char-neck"></div><div class="char-coat"><span class="coat-badge">Cu</span></div><div class="char-arm arm-left"></div><div class="char-arm arm-right"></div><div class="char-leg leg-left"></div><div class="char-leg leg-right"></div></div>
         <div class="corridor-caption" id="corridor-caption">CITOPLASMA · INTERIOR CELULAR</div><div class="scene-message" id="scene-message"><b>¡Nos hemos miniaturizado!</b><span>Estás dentro de una célula humana. Avanza por el citoplasma hasta el complejo SOD1.</span></div>
       </div>
       <div class="walk-controls" id="walk-controls"><button id="walk-left" aria-label="Caminar a la izquierda">←</button><div><b>MOVERSE POR LA CÉLULA</b><small>Flechas · A / D</small></div><button id="walk-right" aria-label="Caminar a la derecha">→</button></div>
       <section class="challenge-panel" id="challenge-panel" aria-hidden="true">
-        <div class="challenge-heading"><span id="puzzle-kicker">ESTACIÓN 01 · DESAFÍO DE COLOR</span><h2 id="puzzle-title">Sigue la señal, <em>exploradora.</em></h2><p id="puzzle-description">Memoriza el color que señala la ruta hacia CCS. Cuando desaparezca, encuentra el mismo tono entre los cuadros cambiantes.</p></div>
-        <div class="color-game" id="color-game">
-          <div class="color-target"><small>RECUERDA ESTE COLOR</small><div id="target-swatch" class="target-swatch"></div><strong id="target-name">Menta</strong><span id="color-instruction">Observa…</span></div>
-          <div class="pastel-grid" id="pastel-grid" aria-label="Cuadrícula de colores"></div>
-          <div class="puzzle-status" id="puzzle-status" aria-live="polite">La señal aparecerá en un instante.</div>
+        <div class="challenge-heading"><span id="puzzle-kicker">MISIÓN 01 · RECOLECTAR COBRE</span><h2 id="puzzle-title">Consigue el <em>cobre.</em></h2><p id="puzzle-description">Una célula no deja el cobre libre por el citoplasma. Resuelve el reto para transportarlo de forma segura.</p></div>
+        <div class="mission-quiz" id="mission-quiz">
+          <div class="mission-question-symbol" id="mission-symbol">Cu⁺</div>
+          <h3 id="mission-question">¿Qué proteína funciona como chaperona de cobre para SOD1?</h3>
+          <div class="mission-options" id="mission-options"></div>
+          <div class="puzzle-status" id="mission-feedback" aria-live="polite">Elige una respuesta para continuar la misión.</div>
+          <button class="mission-next" id="mission-next" disabled>Continuar →</button>
         </div>
-        <div class="memory-game" id="memory-game" hidden>
-          <div class="memory-topline"><span>MEMORAMA INTRACELULAR</span><b id="memory-pairs">0 / 4 parejas</b></div>
-          <p>Encuentra las cuatro parejas: relaciona cada componente con su símbolo o función.</p>
-          <div class="memory-grid" id="memory-grid"></div>
-          <div class="puzzle-status" id="memory-status" aria-live="polite">Voltea dos cartas para encontrar una pareja.</div>
-        </div>
-      </section>>
+      </section>
       <section class="mission-overlay" id="mission-overlay" aria-hidden="true"><div class="mission-modal" id="mission-modal"></div></section>
     </main>
     <footer class="game-footer"><span>ATLAS BIOINORGÁNICO</span><span>CU · FE · HOMEOSTASIS</span><span id="game-progress-label">NIVEL 01 / 04</span></footer>
