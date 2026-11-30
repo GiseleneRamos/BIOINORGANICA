@@ -45,15 +45,23 @@
     <section class="game-screen" id="game-screen" aria-hidden="true">
   <div class="game-world">
     <header class="game-header"><a class="game-brand" href="#inicio">◈ ATLAS BIOINORGÁNICO</a><div class="game-level">MISIÓN 01 <span>·</span> RESCATE INTRACELULAR</div><button id="close-game" class="game-close">× <span>Salir de la misión</span></button></header>
-    <div class="game-hud"><div><small>OPERATIVA</small><strong id="game-phase">EXPLORACIÓN DEL CITOPLASMA</strong></div><div class="hud-timer" id="game-timer-wrap"><small>TIEMPO</small><strong id="game-timer">00:25</strong></div></div>
+    <div class="game-hud"><div><small>LOCALIZACIÓN · CITOSOL</small><strong id="game-phase">EXPLORACIÓN DEL CITOPLASMA</strong></div><div class="hud-timer" id="game-timer-wrap"><small>TIEMPO</small><strong id="game-timer">00:25</strong></div></div>
     <main class="game-stage">
       <div class="corridor-scene cell-world-scene" id="corridor-scene">
-        <div class="cell-membrane-outer"></div><div class="cell-membrane-inner"></div><div class="cytoplasm-glow"></div><div class="cell-nucleus-bg"><span>NÚCLEO</span></div>
-        <div class="organelle mitochondria-one"><i></i><b>MITOCONDRIA</b></div><div class="organelle mitochondria-two"><i></i></div><div class="organelle vesicle-one"><span>Fe</span></div><div class="organelle vesicle-two"><span>Cu</span></div>
-        <div class="protein-cloud protein-a">SOD1</div><div class="protein-cloud protein-b">CCS</div><div class="cell-particles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="cell-path"><span>RUTA INTRACELULAR</span><i></i></div>
+        <div class="cell-membrane-outer"><span class="membrane-label">MEMBRANA PLASMÁTICA · BICAPA LIPÍDICA</span></div><div class="cell-membrane-inner"></div><div class="cytoplasm-glow"></div>
+        <div class="cytoskeleton"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="cell-nucleus-bg"><span>NÚCLEO</span><i class="nucleolus"></i><b>ENVOLTURA NUCLEAR</b></div>
+        <div class="organelle mitochondria-one"><i></i><b>MITOCONDRIA</b></div><div class="organelle mitochondria-two"><i></i></div>
+        <div class="organelle endoplasmic-reticulum"><i></i><i></i><i></i><b>RETÍCULO ENDOPLASMÁTICO</b></div>
+        <div class="organelle golgi-body"><i></i><i></i><i></i><b>GOLGI</b></div>
+        <div class="organelle vesicle-one"><span>Fe</span></div><div class="organelle vesicle-two"><span>Cu</span></div>
+        <div class="ribosome ribosome-a"></div><div class="ribosome ribosome-b"></div><div class="ribosome ribosome-c"></div>
+        <div class="protein-cloud protein-a"><span class="protein-fold">SOD1</span><small>Cu/Zn</small></div><div class="protein-cloud protein-b"><span class="protein-fold">CCS</span><small>CHAPERONA</small></div>
+        <div class="cell-particles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="cell-path"><span>TRAYECTORIA INTRACELULAR</span><i></i></div>
         <div class="warning-beacon" id="warning-beacon"><i></i></div><div class="carried-copper" id="carried-copper" aria-hidden="true">Cu⁺</div>
         <div class="character mini-explorer" id="game-character" aria-label="Investigadora miniaturizada dentro de la célula"><div class="char-shadow"></div><div class="char-backpack"></div><div class="char-head"><div class="char-hair"></div><div class="char-face"><i></i><i></i></div></div><div class="char-neck"></div><div class="char-coat"><span class="coat-badge">Cu</span></div><div class="char-arm arm-left"></div><div class="char-arm arm-right"></div><div class="char-leg leg-left"></div><div class="char-leg leg-right"></div></div>
-        <div class="corridor-caption" id="corridor-caption">CITOPLASMA · INTERIOR CELULAR</div><div class="scene-message" id="scene-message"><b>¡Nos hemos miniaturizado!</b><span>Estás dentro de una célula humana. Avanza por el citoplasma hasta el complejo SOD1.</span></div>
+        <div class="corridor-caption" id="corridor-caption">CITOSOL · ESCALA CONCEPTUAL</div><div class="scene-message" id="scene-message"><b>¡Nos hemos miniaturizado!</b><span>Explora el citosol entre orgánulos, filamentos y complejos proteicos. Escala celular conceptual, no a tamaño real.</span></div>
       </div>
       <div class="walk-controls" id="walk-controls"><button id="walk-left" aria-label="Caminar a la izquierda">←</button><div><b>MOVERSE POR LA CÉLULA</b><small>Flechas · A / D</small></div><button id="walk-right" aria-label="Caminar a la derecha">→</button></div>
       <section class="challenge-panel" id="challenge-panel" aria-hidden="true">
