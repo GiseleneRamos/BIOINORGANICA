@@ -660,3 +660,22 @@ body:before{background-image:radial-gradient(#8e604c .65px,transparent .65px);op
 .memory-card.flipped{background:#fff8f0;border:2px solid #bd8664}.memory-card.matched{background:#dce9dc;border:2px solid #8baa8c;color:#426449;cursor:default}
 .memory-card:focus-visible,.pastel-tile:focus-visible{outline:3px solid #80563e;outline-offset:3px}
 @media(max-width:520px){.pastel-grid{gap:7px;max-width:300px}.pastel-tile{min-height:0;border-radius:10px}.memory-grid{gap:6px}.memory-card{border-radius:9px}.challenge-panel{padding:16px 12px}}
+
+
+/* Misión de transporte de cobre hacia la chaperona CCS y SOD1 */
+.mission-quiz{max-width:620px;margin:0 auto;text-align:center}
+.mission-question-symbol{display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;border-radius:18px;background:linear-gradient(145deg,#f3d7c4,#dfaa87);color:#68442f;font:800 19px var(--display);box-shadow:0 5px 16px #704a3020;margin-bottom:12px}
+.mission-quiz h3{font:800 clamp(16px,2.5vw,22px) var(--display);color:#493529;margin:4px auto 16px;max-width:520px}
+.mission-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.mission-option{min-height:58px;padding:12px 10px;border:1px solid #d9bda8;border-radius:13px;background:#fff9f2;color:#654a39;font:700 11px var(--body);cursor:pointer;transition:.18s}
+.mission-option:hover:not(:disabled){transform:translateY(-2px);border-color:#b66a45;background:#f9e9dc}
+.mission-option:disabled{cursor:default;opacity:.72}
+.mission-option.correct{background:#dcebdc;border:2px solid #82a987;color:#315c3a;opacity:1}
+.mission-option.incorrect{background:#f7dfd7;border-color:#c66e50}
+.mission-option.muted{opacity:.42}
+.mission-next{border:0;border-radius:999px;padding:12px 24px;background:#493529;color:#fff8f0;font-weight:800;font-size:11px;cursor:pointer}
+.mission-next:disabled{opacity:.35;cursor:not-allowed}
+.carried-copper{position:absolute;z-index:8;left:calc(8% + 22px);bottom:30%;width:37px;height:37px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#f7d4a5,#bd7045 68%,#81472e);color:#fff;font-size:12px;font-weight:900;box-shadow:0 0 0 7px #d28d5c35,0 0 22px #d28d5c99;opacity:0;transform:scale(.5);transition:opacity .4s,transform .4s}
+.carried-copper.visible{opacity:1;transform:scale(1);animation:copper-pulse 1.8s infinite}
+@keyframes copper-pulse{50%{box-shadow:0 0 0 12px #d28d5c18,0 0 30px #d28d5cbb}}
+@media(max-width:600px){.mission-options{grid-template-columns:1fr}.mission-option{min-height:46px}.carried-copper{bottom:25%}}
