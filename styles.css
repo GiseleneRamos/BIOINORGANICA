@@ -273,3 +273,72 @@ body:before{position:fixed;inset:0;z-index:-1;opacity:.28;content:"";pointer-eve
 .footer{background:radial-gradient(ellipse at 10% 0%,#7d67d6,transparent 42%),#28243d}
 @media(max-width:850px){.hero-art{right:-125px;opacity:.25}.playground-heading{grid-template-columns:1fr;gap:18px}.learning-cards{grid-template-columns:1fr 1fr}.quiz-zone{grid-template-columns:1fr;gap:20px}.quiz-options{grid-template-columns:1fr}}
 @media(max-width:600px){.playground{padding:75px 22px}.playground-top{align-items:flex-start;flex-direction:column}.learning-cards{grid-template-columns:1fr}.learn-card{min-height:235px}.quiz-zone{margin-top:65px}.quiz-card{padding:23px}.surprise-strip{align-items:flex-start;flex-wrap:wrap;padding:22px}.surprise-strip div{min-width:70%}.surprise-strip button{margin-left:62px}.intro{margin-left:10px;margin-right:10px;border-radius:30px 8px 30px 8px}}
+
+
+/* PALETA COBRE + TERRACOTA — identidad cálida del Atlas */
+:root{
+ --ink:#352820;--muted:#766258;--green:#8b4b35;
+ --paper:#f8f0e8;--copper:#b66a45;--terracotta:#c66e50;
+ --clay:#df9b78;--sand:#ead2bd;--cream:#fff9f2;
+}
+html{scroll-behavior:smooth}
+body{color:#352820;background-color:#f8f0e8;
+ background-image:
+ radial-gradient(ellipse at 4% 9%,rgba(198,110,80,.23) 0 5%,transparent 5.3%),
+ radial-gradient(ellipse at 96% 17%,rgba(234,210,189,.85) 0 7%,transparent 7.3%),
+ radial-gradient(ellipse at 7% 39%,rgba(182,106,69,.16) 0 6%,transparent 6.3%),
+ radial-gradient(ellipse at 98% 57%,rgba(223,155,120,.28) 0 8%,transparent 8.3%),
+ radial-gradient(ellipse at 3% 83%,rgba(139,75,53,.13) 0 7%,transparent 7.3%),
+ radial-gradient(ellipse at 92% 94%,rgba(234,210,189,.8) 0 6%,transparent 6.3%)}
+body:before{background-image:radial-gradient(#8e604c .65px,transparent .65px);opacity:.2}
+.topbar{background:rgba(255,249,242,.9);border-color:#e8d5c6}
+.brand-mark,.brand b,.section-kicker,.eyebrow{color:#a85d3c}
+.hero{background:
+ radial-gradient(ellipse at 85% 22%,rgba(223,155,120,.65),transparent 32%),
+ radial-gradient(ellipse at 78% 85%,rgba(182,106,69,.26),transparent 28%),
+ linear-gradient(125deg,#f6e5d6 0%,#f1d8c7 38%,#ead0bd 100%)}
+.hero:before{background:#c87956;opacity:.38}
+.hero:after{color:#a95739}
+.hero h1{color:#352820}.hero h1 em{color:#a85d3c}
+.hero-lead{color:#665044}
+.hero-art{background:radial-gradient(circle,#fff8ef 0%,#e7b28f 38%,rgba(182,106,69,.42) 72%);box-shadow:20px 22px 0 rgba(139,75,53,.12)}
+.atom-core{background:linear-gradient(145deg,#d98c65,#8b4934);box-shadow:0 16px 45px #8b493455}
+.atom-ring{border-color:#b66a45}.atom-node{border-color:#c98a68;color:#81442f}
+.hero-bottom{color:#82695b}
+.playground:before{background:#e6b18f;opacity:.43}
+.playground:after{color:#c66e50}
+.sticker{background:#e8b18e;color:#493025;border-color:#493025}
+.playground-heading h2{color:#352820}
+.playground-heading h2 em{color:#ad6040}
+.playground-heading p,.quiz-copy p{color:#766258}
+.learn-card{color:#352820;border-color:#493025;box-shadow:7px 8px 0 #493025}
+.learn-card:hover{box-shadow:11px 12px 0 #493025}
+.learn-copper{background:#e9b08e}
+.learn-iron{background:#d9a17f}
+.learn-link{background:#ead1b8}
+.card-doodle{color:#79442f}
+.quiz-progress{background:#ead9cb}
+.quiz-progress span{background:#b66a45}
+.quiz-copy small{color:#8c6c5b}
+.quiz-card{background:#fffaf5;border-color:#493025;box-shadow:9px 10px 0 #d7aa8d}
+.quiz-tag{color:#a85d3c}
+.quiz-options button{border-color:#e3c9b7;background:#fbf1e9;color:#493025}
+.quiz-options button:hover{border-color:#b66a45;background:#f4dfd0}
+.quiz-options button.correct{background:#e7c5a7;border-color:#98603f}
+.quiz-options button.wrong{background:#f2d0c3;border-color:#c66e50}
+.quiz-feedback{color:#766258}
+.quiz-next{background:#493025}
+.surprise-strip{background:#493025}
+.surprise-star{color:#e9b08e}
+.surprise-strip p{color:#f0dfd3}
+.surprise-strip button{border-color:#d99b78}
+.intro{background:rgba(255,249,242,.78)}
+.copper-section{background:radial-gradient(ellipse at 100% 15%,rgba(198,110,80,.25),transparent 30%),linear-gradient(130deg,#f6e9df,#f2d9ca 60%,#ead0bd)}
+.iron-section{background:radial-gradient(ellipse at 0% 80%,rgba(182,106,69,.18),transparent 30%),linear-gradient(145deg,#f8efe6,#f1dfd0 50%,#ead2bd)}
+.copper-section:before{background:#c66e50;opacity:.13;box-shadow:0 0 0 28px rgba(139,75,53,.05),0 0 0 58px rgba(139,75,53,.03)}
+.iron-section:before{background:#b66a45;opacity:.1;box-shadow:0 0 0 26px rgba(139,75,53,.05),0 0 0 58px rgba(139,75,53,.03)}
+.comparison{background:rgba(255,249,242,.82)}
+.footer{background:radial-gradient(ellipse at 10% 0%,#a85d3c,transparent 42%),#352820}
+@media(max-width:600px){
+ body{background-image:radial-gradient(ellipse at 0% 14%,rgba(198,110,80,.2) 0 13%,transparent 13.2%),radial-gradient(ellipse at 100% 47%,rgba(223,155,120,.2) 0 12%,transparent 12.2%),radial-gradient(ellipse at 0% 82%,rgba(182,106,69,.13) 0 13%,transparent 13.2%)}
+}
