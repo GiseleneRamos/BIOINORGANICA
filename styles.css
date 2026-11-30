@@ -608,3 +608,33 @@ body:before{background-image:radial-gradient(#8e604c .65px,transparent .65px);op
 .game-footer{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-top:1px solid rgba(234,210,189,.13);font-size:8px;letter-spacing:.14em;font-weight:800;color:#b49a85}
 @media(max-width:650px){.game-header{height:58px}.game-brand{font-size:9px}.game-level{display:none}.game-close{padding:8px 10px}.game-close span{font-size:9px}.corridor-scene{height:48vh;min-height:320px}.corridor-back{left:24%;right:24%}.character{transform:translateX(-50%) scale(.82);transform-origin:bottom center}.scene-message{max-width:205px;left:9px;top:9px}.transfer-lab{grid-template-columns:65px 12px minmax(0,1fr) 12px 65px;gap:5px}.ion{width:46px;height:46px;font-size:17px}.carrier-buttons{grid-template-columns:1fr;gap:6px}.carrier-buttons button{min-height:44px;flex-direction:row;justify-content:space-between;padding:8px 12px}.carrier-buttons button span{font-size:8px}.sod-target{padding:10px 2px}.sod-target span{font-size:15px}.challenge-panel{padding:16px 12px}.challenge-heading p{font-size:11px}.game-footer{font-size:7px;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){.character.walking .leg-left,.character.walking .leg-right,.character.walking .arm-left,.character.walking .arm-right,.warning-beacon.flashing i{animation:none!important}}
+
+
+/* ESCENARIO CELULAR: la aventura ocurre dentro de una célula humana */
+.cell-world-scene{background:radial-gradient(ellipse at 50% 48%,#d6a47d 0,#9e6d58 35%,#553f3b 74%,#263031 100%);perspective:none;isolation:isolate}
+.cell-membrane-outer{position:absolute;inset:-18% -8%;border:clamp(18px,3vw,36px) solid rgba(236,190,151,.28);border-radius:48% 52% 46% 54%;box-shadow:inset 0 0 28px rgba(255,220,177,.28),0 0 55px rgba(241,194,147,.15);transform:rotate(-7deg);z-index:-1}
+.cell-membrane-inner{position:absolute;inset:-10% -2%;border:2px solid rgba(255,224,186,.38);border-radius:52% 48% 54% 46%;transform:rotate(5deg);z-index:-1}
+.cytoplasm-glow{position:absolute;inset:0;background:radial-gradient(ellipse at 48% 52%,rgba(248,209,160,.32),transparent 60%),linear-gradient(125deg,rgba(42,54,48,.35),transparent 45%,rgba(58,39,42,.24));z-index:-1}
+.cell-nucleus-bg{position:absolute;width:clamp(150px,26vw,310px);height:clamp(130px,23vw,270px);right:9%;top:10%;border-radius:47% 53% 48% 52%;background:radial-gradient(ellipse at 35% 30%,#b78d91,#725d71 62%,#4a4658);border:8px solid rgba(230,193,168,.35);box-shadow:inset 0 0 35px #3d3348,0 0 35px rgba(218,170,154,.18);display:grid;place-items:center;transform:rotate(13deg);color:rgba(255,232,213,.65);font-size:9px;letter-spacing:.2em;font-weight:900}
+.organelle{position:absolute;border:2px solid rgba(244,207,170,.6);box-shadow:inset 0 0 18px rgba(255,231,193,.2),0 10px 30px rgba(34,22,23,.25);z-index:1}
+.mitochondria-one{left:13%;top:20%;width:clamp(100px,19vw,205px);height:clamp(45px,9vw,92px);border-radius:50%;background:linear-gradient(145deg,#b66f51,#704b49);transform:rotate(-24deg)}
+.mitochondria-one i,.mitochondria-two i{position:absolute;inset:10px;border-radius:50%;background:repeating-linear-gradient(90deg,transparent 0 12px,rgba(255,216,170,.55) 13px 16px,transparent 17px 25px)}
+.mitochondria-one b{position:absolute;bottom:-19px;left:20%;font-size:7px;letter-spacing:.13em;color:#f4d8bf;white-space:nowrap}
+.mitochondria-two{right:18%;bottom:13%;width:clamp(80px,15vw,160px);height:clamp(40px,7vw,75px);border-radius:50%;background:linear-gradient(145deg,#b66f51,#704b49);transform:rotate(22deg)}
+.vesicle-one,.vesicle-two{width:48px;height:48px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#f1d2a4,#ad775c 75%);display:grid;place-items:center;color:#fff0db;font:800 12px var(--display)}
+.vesicle-one{left:40%;top:13%}.vesicle-two{right:12%;bottom:35%;width:35px;height:35px;background:radial-gradient(circle at 30% 30%,#edc28d,#a65d3e)}
+.protein-cloud{position:absolute;padding:9px 15px;border-radius:45% 55% 48% 52%;background:rgba(230,197,156,.88);border:1px solid rgba(255,238,213,.7);color:#694638;font:800 10px var(--display);box-shadow:0 0 20px rgba(247,210,166,.25);z-index:2}
+.protein-a{right:29%;bottom:23%;transform:rotate(-13deg)}.protein-b{left:28%;bottom:18%;transform:rotate(12deg);background:rgba(190,143,113,.9)}
+.cell-particles{position:absolute;inset:0;z-index:0}.cell-particles i{position:absolute;width:5px;height:5px;border-radius:50%;background:#f8d9a8;box-shadow:0 0 10px 3px rgba(255,213,157,.45);animation:floatParticle 4s ease-in-out infinite alternate}
+.cell-particles i:nth-child(1){left:18%;top:45%}.cell-particles i:nth-child(2){left:34%;top:60%;animation-delay:-1s}.cell-particles i:nth-child(3){left:53%;top:30%;animation-delay:-2s}.cell-particles i:nth-child(4){left:72%;top:58%;animation-delay:-.5s}.cell-particles i:nth-child(5){left:83%;top:27%;animation-delay:-1.5s}.cell-particles i:nth-child(6){left:9%;top:70%;animation-delay:-2.5s}.cell-particles i:nth-child(7){left:61%;top:76%;animation-delay:-3s}.cell-particles i:nth-child(8){left:43%;top:82%;animation-delay:-1.2s}.cell-particles i:nth-child(9){left:26%;top:12%;animation-delay:-2.2s}.cell-particles i:nth-child(10){left:90%;top:70%;animation-delay:-.8s}.cell-particles i:nth-child(11){left:66%;top:13%;animation-delay:-1.8s}.cell-particles i:nth-child(12){left:8%;top:28%;animation-delay:-2.8s}
+@keyframes floatParticle{to{transform:translate(10px,-15px);opacity:.35}}
+.cell-path{position:absolute;left:8%;right:8%;bottom:10%;height:2px;background:linear-gradient(90deg,transparent,rgba(255,225,187,.65),transparent);z-index:1}
+.cell-path span{position:absolute;left:0;bottom:9px;color:rgba(255,228,196,.78);font-size:7px;letter-spacing:.16em;font-weight:900}.cell-path i{position:absolute;left:0;top:-3px;width:8px;height:8px;border-radius:50%;background:#f1c18e;box-shadow:0 0 12px 4px #eab17e;animation:pathPulse 2s infinite alternate}
+@keyframes pathPulse{to{left:95%;opacity:.45}}
+.cell-world-scene .character{bottom:9%;z-index:6;transform:translateX(-50%) scale(.66);transform-origin:bottom center}
+.cell-world-scene .char-coat{background:linear-gradient(90deg,#d6e1d9,#f3f0df 50%,#b8d0c4)}
+.cell-world-scene .char-backpack{background:#8e694f}
+.cell-world-scene .corridor-caption{color:#f3d7b9;text-shadow:0 1px 4px #49312b}
+.cell-world-scene .scene-message{background:rgba(33,35,34,.8);border-color:#d59a6e}
+.cell-world-scene .warning-beacon{top:12%;right:10%}
+@media(max-width:650px){.cell-nucleus-bg{right:2%;top:13%;width:145px;height:130px}.mitochondria-one{left:5%;top:26%}.mitochondria-two{right:6%;bottom:14%}.cell-world-scene .character{transform:translateX(-50%) scale(.56)}.protein-a{right:23%;bottom:27%}.vesicle-one{left:44%;top:15%}}
