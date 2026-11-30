@@ -971,3 +971,9 @@ body:before{background-image:radial-gradient(#8e604c .65px,transparent .65px);op
 .l4-world.l4-step .l4-first-person{animation:l4-bob .38s ease-in-out}
 @keyframes l4-pulse{0%,100%{opacity:.55;filter:brightness(.8)}50%{opacity:1;filter:brightness(1.7)}}@keyframes l4-float{0%,100%{translate:0 0;opacity:.45}50%{translate:15px -20px;opacity:1}}@keyframes l4-bob{50%{translate:0 8px}}
 @media(max-width:650px){.l4-header,.l4-footer{font-size:7px;padding:12px 3vw}.l4-hud{padding:10px 3vw}.l4-hud strong{font-size:8px}.l4-stage{min-height:540px}.l4-world{height:420px;border-radius:28px 28px 65px 65px}.l4-spectrometer{left:5%;top:27%;width:39%;height:36%}.l4-spectrum-panel{right:3%;top:12%;width:51%;height:49%;padding:9px}.l4-spectrum-head{font-size:7px}.l4-clue{max-width:190px;left:3%;bottom:8%;font-size:9px;padding:9px}.l4-scanner{font-size:7px;right:8px;bottom:9px}.l4-controls{gap:10px}.l4-controls b{font-size:8px}.l4-controls small{font-size:8px;max-width:180px}.l4-pad button{width:39px;height:35px}.l4-quiz,.l4-complete{padding:18px}.l4-quiz #l4-options button{font-size:11px}}
+
+
+/* Autoría visible al inicio del Atlas */
+.hero-author{margin:0 0 1.15rem!important;color:#8f624e;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;line-height:1.6}
+.hero-author strong{display:inline-block;color:#68402f;font-weight:800;letter-spacing:.045em}
+@media(max-width:600px){.hero-author{font-size:.66rem;letter-spacing:.08em}}
