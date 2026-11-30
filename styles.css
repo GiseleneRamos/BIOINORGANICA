@@ -794,3 +794,31 @@ body:before{background-image:radial-gradient(#8e604c .65px,transparent .65px);op
 @keyframes fp-walk{0%{transform:translate3d(0,0,180px)}35%{transform:translate3d(0,-13px,180px) rotate(-1deg)}70%{transform:translate3d(0,3px,180px) rotate(1deg)}100%{transform:translate3d(0,0,180px)}}
 .walk-controls button{touch-action:manipulation;min-width:48px;min-height:48px;cursor:pointer}
 .cell-world-scene .carried-copper{z-index:13;transition:opacity .2s,transform .2s}
+
+/* Exploración libre en profundidad y desplazamiento lateral */
+.cell-world-scene{--camera-x:0px;--camera-y:0px}
+.cell-world-scene .cell-nucleus-bg,
+.cell-world-scene .organelle,
+.cell-world-scene .ribosome,
+.cell-world-scene .protein-cloud,
+.cell-world-scene .cytoskeleton,
+.cell-world-scene .cell-particles,
+.cell-world-scene .cell-path,
+.cell-world-scene .cell-membrane-inner,
+.cell-world-scene .cell-membrane-outer{
+ translate:calc(var(--camera-x)*-.34) calc(var(--camera-y)*.30);
+ transition:translate .38s cubic-bezier(.2,.7,.2,1);
+ will-change:translate;
+}
+.cell-world-scene .cell-nucleus-bg{translate:calc(var(--camera-x)*-.12) calc(var(--camera-y)*.10)}
+.cell-world-scene .cell-membrane-inner,.cell-world-scene .cell-membrane-outer{translate:calc(var(--camera-x)*-.06) calc(var(--camera-y)*.05)}
+.cell-world-scene .cell-path{translate:calc(var(--camera-x)*-.4) calc(var(--camera-y)*.48)}
+.walk-controls{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap}
+.walk-pad{display:flex;flex-direction:column;align-items:center;gap:5px}
+.walk-pad>div{display:flex;gap:5px}
+.walk-pad button{width:48px;height:44px;border:1px solid #e6c19b88;border-radius:12px;background:linear-gradient(145deg,#35434a,#18252d);color:#f8e4ce;font-size:21px;box-shadow:0 4px 12px #10182055}
+.walk-hint{display:flex;flex-direction:column;gap:5px}
+.walk-hint b{font:800 10px var(--display);letter-spacing:.13em;color:#f1d5b8}
+.walk-hint small{font-size:10px;color:#f4e7d8b8}
+.cell-world-scene.camera-step .fp-hands{animation:fp-walk .38s ease-in-out}
+@media(max-width:600px){.walk-controls{gap:12px}.walk-pad button{width:44px;height:42px}.walk-hint{max-width:180px}}
