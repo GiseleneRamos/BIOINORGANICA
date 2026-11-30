@@ -17,7 +17,7 @@
     <a class="brand" href="#inicio" aria-label="Atlas Bioinorgánico, inicio"><span class="brand-mark">◈</span><span>ATLAS <b>BIOINORGÁNICO</b></span></a>
     <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
     <nav class="main-nav" aria-label="Navegación principal">
-      <a href="#fundamentos">Fundamentos</a><a href="#cobre">Cobre</a><a href="#hierro">Hierro</a><a href="#interaccion">Interacción Cu–Fe</a><a href="#bibliografia">Bibliografía</a>
+      <a href="#explora">Explora</a><a href="#fundamentos">Fundamentos</a><a href="#cobre">Cobre</a><a href="#hierro">Hierro</a><a href="#interaccion">Interacción Cu–Fe</a><a href="#bibliografia">Bibliografía</a>
     </nav>
     <a class="top-cta" href="#bibliografia">Explorar fuentes <span>↗</span></a>
   </header>
@@ -41,7 +41,27 @@
       <div class="hero-bottom"><span>01 / 04 — ELEMENTOS ESENCIALES</span><span>DESPLAZA PARA DESCUBRIR ↓</span></div>
     </section>
 
-    <section class="intro section-wrap" id="fundamentos">
+
+    <section class="playground section-wrap" id="explora">
+      <div class="playground-top"><span class="section-kicker">ANTES DE ENTRAR AL LABORATORIO…</span><span class="sticker">CURIOSIDAD ACTIVADA ✳</span></div>
+      <div class="playground-heading"><h2>Aprende jugando.<br><em>Conecta los puntos.</em></h2><p>No necesitas memorizarlo todo de golpe. Explora, prueba una respuesta y descubre qué pasa dentro de tus células.</p></div>
+      <div class="learning-cards">
+        <button class="learn-card learn-copper" data-fact="copper" aria-expanded="false"><span class="card-doodle">Cu</span><small>MINI EXPLORACIÓN 01</small><b>¿Por qué el cobre cambia de personalidad?</b><span class="card-hint">Toca para descubrir ↗</span><span class="card-reveal">Porque puede alternar entre Cu(I) y Cu(II). Ese cambio le permite aceptar y donar electrones, como en la citocromo c oxidasa y la SOD1.</span></button>
+        <button class="learn-card learn-iron" data-fact="iron" aria-expanded="false"><span class="card-doodle">Fe</span><small>MINI EXPLORACIÓN 02</small><b>¿Por qué el hierro es tan útil… y tan peligroso?</b><span class="card-hint">Toca para descubrir ↗</span><span class="card-reveal">Fe(II) y Fe(III) participan en reacciones redox. Pero si queda hierro lábil sin controlar, puede impulsar la reacción de Fenton y generar radicales muy reactivos.</span></button>
+        <button class="learn-card learn-link" data-fact="link" aria-expanded="false"><span class="card-doodle">↔</span><small>MINI EXPLORACIÓN 03</small><b>¿Qué tienen que ver el cobre y el hierro?</b><span class="card-hint">Toca para descubrir ↗</span><span class="card-reveal">La ceruloplasmina usa cobre para oxidar Fe(II) a Fe(III). Así ayuda a que el hierro se una a transferrina y pueda viajar por la sangre.</span></button>
+      </div>
+      <div class="quiz-zone" id="quiz">
+        <div class="quiz-copy"><span class="section-kicker">PAUSA INTERACTIVA · 60 SEGUNDOS</span><h3>¿Qué tanto descubriste?</h3><p>Responde y recibe una explicación. Equivocarse también es parte de aprender.</p><div class="quiz-progress"><span id="quiz-progress-fill"></span></div><small id="quiz-count">PREGUNTA 1 DE 4</small></div>
+        <div class="quiz-card">
+          <div class="quiz-tag">RETO BIOINORGÁNICO</div><h4 id="quiz-question">¿Qué proteína transporta cobre hacia SOD1?</h4>
+          <div class="quiz-options" id="quiz-options"><button data-answer="a">ATOX1</button><button data-answer="b">CCS</button><button data-answer="c">Transferrina</button></div>
+          <div class="quiz-feedback" id="quiz-feedback" aria-live="polite">Elige una respuesta para ver la explicación.</div>
+          <button class="quiz-next" id="quiz-next" disabled>Siguiente pregunta →</button>
+        </div>
+      </div>
+      <div class="surprise-strip"><span class="surprise-star">✳</span><div><b>Un dato inesperado</b><p id="surprise-text">La ceruloplasmina lleva varios átomos de cobre y, aun así, su trabajo ayuda a mover otro metal: el hierro.</p></div><button id="surprise-button">Sorpréndeme ↻</button></div>
+    </section>
+\n    <section class="intro section-wrap" id="fundamentos">
       <div class="section-kicker">01 — PRINCIPIOS FUNDAMENTALES</div>
       <div class="intro-grid">
         <div><h2>La química inorgánica<br>también es <em>biología.</em></h2></div>
