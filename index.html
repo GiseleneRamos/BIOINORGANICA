@@ -42,7 +42,36 @@
     </section>
 
 
-    <section class="game-screen" id="game-screen" aria-hidden="true">\n      <div class="game-shell">\n        <header class="game-header"><a class="game-brand" href="#inicio">◈ ATLAS BIOINORGÁNICO</a><button id="close-game" class="game-close" aria-label="Cerrar minijuego">× <span>Volver al Atlas</span></button></header>\n        <div class="game-intro"><span class="game-kicker">MISIÓN INTERACTIVA · 4 ETAPAS</span><h2>Rescate en la <em>célula.</em></h2><p>El equilibrio metálico está en riesgo. Resuelve cuatro desafíos para ayudar a la célula a recuperar su funcionamiento.</p></div>\n        <div class="game-layout">\n          <div class="cell-map" aria-label="Mapa ilustrado de una célula con cuatro estaciones"><div class="cell-membrane"><div class="cell-nucleus"><span>Cu</span><small>Fe</small></div><div class="cell-organelle organelle-one">CCS</div><div class="cell-organelle organelle-two">Fe</div><div class="cell-organelle organelle-three">O₂</div><div class="cell-organelle organelle-four">UV</div><i class="cell-dot dot-one"></i><i class="cell-dot dot-two"></i><i class="cell-dot dot-three"></i><i class="cell-dot dot-four"></i></div><div class="cell-map-caption">MAPA CELULAR · TOCA LOS RETOS EN ORDEN</div></div>\n          <div class="mission-card"><div class="mission-top"><span id="game-stage-label">ESTACIÓN 01 / 04</span><span id="game-score">0 PUNTOS</span></div><div class="mission-track"><span id="game-track"></span></div><div class="mission-symbol" id="game-symbol">Cu</div><h3 id="game-question">¿Quién entrega cobre a SOD1?</h3><p id="game-context">Una proteína necesita recibir cobre de forma segura para madurar.</p><div class="mission-options" id="game-options"></div><div class="mission-feedback" id="game-feedback" aria-live="polite">Elige una opción para continuar la misión.</div><button class="game-next" id="game-next" disabled>Siguiente estación →</button></div>\n        </div>\n        <footer class="game-footer"><span>ATLAS BIOINORGÁNICO</span><span>CU · FE · REDOX · COORDINACIÓN</span></footer>\n      </div>\n    </section>\n\n    <section class="playground section-wrap" id="explora">
+    <section class="game-screen" id="game-screen" aria-hidden="true">
+  <div class="game-world">
+    <header class="game-header"><a class="game-brand" href="#inicio">◈ ATLAS BIOINORGÁNICO</a><div class="game-level">MISIÓN 01 <span>·</span> ENTREGA DE COBRE</div><button id="close-game" class="game-close">× <span>Salir de la misión</span></button></header>
+    <div class="game-hud"><div><small>OPERATIVA</small><strong id="game-phase">ACCESO AL LABORATORIO</strong></div><div class="hud-timer" id="game-timer-wrap"><small>TIEMPO</small><strong id="game-timer">00:25</strong></div></div>
+    <main class="game-stage">
+      <div class="corridor-scene" id="corridor-scene">
+        <div class="corridor-ceiling"></div><div class="corridor-wall wall-left"></div><div class="corridor-wall wall-right"></div>
+        <div class="corridor-back"><div class="lab-door"><span>LABORATORIO DE METALOPROTEÍNAS</span><b>01</b></div></div>
+        <div class="corridor-floor"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="ceiling-lights"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="warning-beacon" id="warning-beacon"><i></i></div>
+        <div class="character" id="game-character" aria-label="Investigadora del Atlas"><div class="char-shadow"></div><div class="char-backpack"></div><div class="char-head"><div class="char-hair"></div><div class="char-face"><i></i><i></i></div></div><div class="char-neck"></div><div class="char-coat"><span class="coat-badge">Cu</span></div><div class="char-arm arm-left"></div><div class="char-arm arm-right"></div><div class="char-leg leg-left"></div><div class="char-leg leg-right"></div></div>
+        <div class="corridor-caption" id="corridor-caption">ACCESO SEGURO · SECTOR DE BIOINORGÁNICA</div>
+        <div class="scene-message" id="scene-message"><b>Objetivo</b><span>Recorre el pasillo hasta el laboratorio. Usa las flechas o las teclas A / D.</span></div>
+      </div>
+      <div class="walk-controls" id="walk-controls"><button id="walk-left" aria-label="Caminar a la izquierda">←</button><div><b>DESPLAZAMIENTO</b><small>Flechas · A / D</small></div><button id="walk-right" aria-label="Caminar a la derecha">→</button></div>
+      <section class="challenge-panel" id="challenge-panel" aria-hidden="true">
+        <div class="challenge-heading"><span>ESTACIÓN 01 · PROTOCOLO CCS</span><h2>Entrega el cobre a <em>SOD1.</em></h2><p>El ion Cu⁺ debe llegar a la superóxido dismutasa 1. Selecciona la chaperona correcta y completa la transferencia antes de que termine el tiempo.</p></div>
+        <div class="transfer-lab">
+          <div class="copper-cargo"><span class="ion">Cu⁺</span><small>CARGA METÁLICA</small></div><div class="transfer-arrow">→</div>
+          <div class="carrier-options"><small>SELECCIONA LA CHAPERONA</small><div class="carrier-buttons"><button data-carrier="ATOX1"><b>ATOX1</b><span>Ruta secretora</span></button><button data-carrier="CCS"><b>CCS</b><span>Chaperona de SOD1</span></button><button data-carrier="TF"><b>Transferrina</b><span>Transporte de hierro</span></button></div></div>
+          <div class="transfer-arrow">→</div><button class="sod-target" id="sod-target" disabled><span>SOD1</span><small>APOENZIMA</small><i>◇</i></button>
+        </div>
+        <div class="challenge-status" id="challenge-status" aria-live="polite">Primero identifica la chaperona. Después activa SOD1 para completar la entrega.</div>
+      </section>
+      <section class="mission-overlay" id="mission-overlay" aria-hidden="true"><div class="mission-modal" id="mission-modal"></div></section>
+    </main>
+    <footer class="game-footer"><span>ATLAS BIOINORGÁNICO</span><span>CU · FE · HOMEOSTASIS</span><span id="game-progress-label">NIVEL 01 / 04</span></footer>
+  </div>
+</section>\n\n    <section class="playground section-wrap" id="explora">
       <div class="playground-top"><span class="section-kicker">ANTES DE ENTRAR AL LABORATORIO…</span><span class="sticker">CURIOSIDAD ACTIVADA ✳</span></div>
       <div class="playground-heading"><h2>Aprende jugando.<br><em>Conecta los puntos.</em></h2><p>No necesitas memorizarlo todo de golpe. Explora, prueba una respuesta y descubre qué pasa dentro de tus células.</p></div>
       <div class="learning-cards">
