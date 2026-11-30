@@ -728,3 +728,44 @@ body:before{background-image:radial-gradient(#8e604c .65px,transparent .65px);op
 .carried-copper{z-index:9}
 .protein-b.active-protein{filter:drop-shadow(0 0 15px #f2c47e);scale:1.12}
 @media(max-width:650px){.endoplasmic-reticulum{left:25%;top:39%;scale:.8}.golgi-body{right:5%;top:46%;scale:.8}.cell-nucleus-bg{opacity:.88}.protein-a{right:15%;bottom:28%}.protein-b{left:18%;bottom:18%}}
+
+
+/* Cámara subjetiva en primera persona: perspectiva 3D CSS */
+.game-stage{perspective:1100px;perspective-origin:50% 48%}
+.cell-world-scene{isolation:isolate;transform-style:preserve-3d;perspective:1000px;perspective-origin:50% 55%;background:radial-gradient(ellipse at 50% 48%,#d7a58b 0%,#986d70 34%,#4a4659 76%,#18252f 100%);transition:background-position .35s}
+.cell-world-scene:after{content:"";position:absolute;inset:0;z-index:12;pointer-events:none;background:linear-gradient(180deg,#0b172344 0%,transparent 18%,transparent 72%,#10151c99 100%),radial-gradient(ellipse at center,transparent 42%,#101722a8 100%);box-shadow:inset 0 0 0 1px #f7dfc522}
+.cell-world-scene .character{display:none!important}
+.cell-world-scene .cell-membrane-outer{transform:translateZ(-120px) scale(1.12);filter:blur(1px)}
+.cell-world-scene .cell-membrane-inner{transform:translateZ(-70px) scale(1.06)}
+.cell-world-scene .cell-nucleus-bg{transform:translateZ(-170px) scale(1.12)}
+.cell-world-scene .mitochondria-one{transform:translateZ(35px) rotateY(-17deg) rotateX(8deg) scale(1.08)}
+.cell-world-scene .mitochondria-two{transform:translateZ(75px) rotateY(14deg) rotateX(-7deg) scale(1.12)}
+.cell-world-scene .endoplasmic-reticulum{transform:translateZ(15px) rotateY(-12deg) rotateX(10deg) rotate(-17deg)}
+.cell-world-scene .golgi-body{transform:translateZ(55px) rotateY(18deg) rotateX(8deg)}
+.cell-world-scene .vesicle-one{transform:translateZ(95px) scale(1.18)}
+.cell-world-scene .vesicle-two{transform:translateZ(115px) scale(1.22)}
+.cell-world-scene .protein-a{transform:translateZ(145px) scale(1.28)}
+.cell-world-scene .protein-b{transform:translateZ(190px) scale(1.34)}
+.cell-world-scene .ribosome{transform:translateZ(80px) scale(1.2)}
+.cell-world-scene .cell-path{transform:translateZ(40px)}
+.cell-world-scene .cell-particles{transform:translateZ(125px)}
+.first-person-overlay{position:absolute;inset:0;z-index:14;pointer-events:none;transform-style:preserve-3d}
+.fp-reticle{position:absolute;left:50%;top:48%;width:22px;height:22px;transform:translate(-50%,-50%);border:1px solid #fff7e6aa;border-radius:50%;box-shadow:0 0 12px #fff6}
+.fp-reticle:before,.fp-reticle:after{content:"";position:absolute;background:#fff9e8bb}
+.fp-reticle:before{width:34px;height:1px;left:-7px;top:10px}.fp-reticle:after{height:34px;width:1px;left:10px;top:-7px}
+.fp-reticle i{position:absolute;width:4px;height:4px;left:8px;top:8px;border-radius:50%;background:#f4bd85}
+.fp-hands{position:absolute;left:0;right:0;bottom:-2%;height:31%;transform:translateZ(180px);filter:drop-shadow(0 -8px 14px #10182088)}
+.fp-glove{position:absolute;bottom:-18%;width:24%;height:75%;background:linear-gradient(145deg,#f5e8d4 0%,#c7b5a4 54%,#786f78 100%);border:2px solid #f7e5ccaa;border-radius:48% 48% 18% 18%;box-shadow:inset 0 8px 12px #fff9,0 0 25px #e9c8a533}
+.fp-left{left:13%;transform:rotate(24deg) skewY(-8deg)}.fp-right{right:13%;transform:rotate(-24deg) skewY(8deg)}
+.fp-scanner{position:absolute;left:50%;bottom:8%;transform:translateX(-50%) rotateX(12deg);padding:9px 16px;border:1px solid #e6c19b88;border-radius:12px;background:linear-gradient(145deg,#35434aee,#18252dee);color:#f2d5b7;font:800 12px var(--display);letter-spacing:.08em;box-shadow:0 8px 28px #10182088}
+.fp-scanner small{display:block;font:700 6px var(--body);letter-spacing:.2em;color:#b9c6bd;text-align:center;margin-top:3px}
+.fp-depth-label{position:absolute;left:18px;top:18px;color:#f6dfc5b8;font-size:7px;letter-spacing:.2em;text-shadow:0 1px 5px #17232b}
+.cell-world-scene .corridor-caption{z-index:15;bottom:17%;left:50%;transform:translateX(-50%);white-space:nowrap}
+.cell-world-scene .scene-message{z-index:16;backdrop-filter:blur(12px);background:#1b252bd9;border:1px solid #e7c19b88;box-shadow:0 10px 30px #111a2488}
+.cell-world-scene.camera-step .organelle{transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.cell-world-scene.camera-step{background-position:calc(var(--camera-x,0px)*-.12) 0}
+.cell-world-scene .carried-copper{left:50%!important;top:56%;bottom:auto;transform:translate(-50%,-50%) scale(.8)}
+.cell-world-scene .carried-copper.visible{transform:translate(-50%,-50%) scale(1)}
+.walk-controls{position:relative;z-index:2}
+.walk-controls>div b{letter-spacing:.12em}
+@media(max-width:650px){.fp-hands{height:24%}.fp-glove{width:29%}.fp-left{left:3%}.fp-right{right:3%}.fp-depth-label{font-size:6px;left:10px;top:10px}.cell-world-scene .corridor-caption{bottom:15%}}
