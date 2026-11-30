@@ -769,3 +769,28 @@ body:before{background-image:radial-gradient(#8e604c .65px,transparent .65px);op
 .walk-controls{position:relative;z-index:2}
 .walk-controls>div b{letter-spacing:.12em}
 @media(max-width:650px){.fp-hands{height:24%}.fp-glove{width:29%}.fp-left{left:3%}.fp-right{right:3%}.fp-depth-label{font-size:6px;left:10px;top:10px}.cell-world-scene .corridor-caption{bottom:15%}}
+
+
+/* Fix: visible camera travel and first-person locomotion feedback */
+.cell-world-scene{overflow:hidden;--camera-x:0px}
+.cell-world-scene .cell-nucleus-bg,
+.cell-world-scene .organelle,
+.cell-world-scene .ribosome,
+.cell-world-scene .protein-cloud,
+.cell-world-scene .cytoskeleton,
+.cell-world-scene .cell-particles,
+.cell-world-scene .cell-path,
+.cell-world-scene .cell-membrane-inner,
+.cell-world-scene .cell-membrane-outer{
+  translate:calc(var(--camera-x)*-.34) 0;
+  transition:translate .42s cubic-bezier(.2,.7,.2,1);
+  will-change:translate;
+}
+.cell-world-scene .cell-nucleus-bg{translate:calc(var(--camera-x)*-.12) 0}
+.cell-world-scene .cell-membrane-inner,.cell-world-scene .cell-membrane-outer{translate:calc(var(--camera-x)*-.06) 0}
+.cell-world-scene .cell-path{translate:calc(var(--camera-x)*-.4) 0}
+.cell-world-scene .fp-hands{transition:transform .22s ease;transform:translate3d(0,0,180px)}
+.cell-world-scene.camera-step .fp-hands{animation:fp-walk .42s ease-in-out}
+@keyframes fp-walk{0%{transform:translate3d(0,0,180px)}35%{transform:translate3d(0,-13px,180px) rotate(-1deg)}70%{transform:translate3d(0,3px,180px) rotate(1deg)}100%{transform:translate3d(0,0,180px)}}
+.walk-controls button{touch-action:manipulation;min-width:48px;min-height:48px;cursor:pointer}
+.cell-world-scene .carried-copper{z-index:13;transition:opacity .2s,transform .2s}
