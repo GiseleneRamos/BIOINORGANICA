@@ -76,6 +76,33 @@
       </section>
       <section class="mission-overlay" id="mission-overlay" aria-hidden="true"><div class="mission-modal" id="mission-modal"></div></section>
     </main>
+    <section class="level-two-screen" id="level-two-screen" aria-hidden="true">
+      <header class="l2-header"><span>◈ ATLAS BIOINORGÁNICO</span><b>NIVEL 02 · DEFENSA ANTIOXIDANTE</b><button id="l2-exit">× Salir</button></header>
+      <div class="l2-hud"><div><small>OPERACIÓN CELULAR</small><strong id="l2-phase">LOCALIZA EL EXCESO DE COBRE</strong></div><div><small>RECORRIDO</small><strong id="l2-progress">TRAMO 1 · 0%</strong></div><div><small>INTEGRIDAD CELULAR</small><strong id="l2-integrity">100%</strong></div></div>
+      <div class="l2-stage">
+        <div class="l2-cell-world" id="l2-cell-world">
+          <div class="l2-membrane"></div><div class="l2-cytoplasm-grid"></div>
+          <div class="l2-nucleus"><i></i><b>NÚCLEO</b></div>
+          <div class="l2-mito l2-mito-a"><i></i><i></i><i></i><b>MITOCONDRIA</b></div>
+          <div class="l2-mito l2-mito-b"><i></i><i></i><i></i></div>
+          <div class="l2-vesicle l2-cu-cloud"><b>Cu⁺</b><small>COBRE LÁBIL</small></div>
+          <div class="l2-protein l2-sod"><b>SOD1</b><small>Cu/Zn</small></div>
+          <div class="l2-protein l2-catalase"><b>CAT</b><small>CATALASA</small></div>
+          <div class="l2-protein l2-gpx"><b>GPx</b><small>GLUTATIÓN</small></div>
+          <div class="l2-protein l2-mt"><b>MT</b><small>METALOTIONEÍNA</small></div>
+          <div class="l2-ros-cloud" id="l2-ros"><i>•OH</i><i>O₂•⁻</i><i>H₂O₂</i><i>•OH</i><i>O₂•⁻</i><i>H₂O₂</i></div>
+          <div class="l2-particles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="l2-route"><span>RUTA DE DEFENSA CELULAR</span><i></i></div>
+          <div class="l2-first-person"><div class="l2-reticle"></div><div class="l2-glove l2-glove-left"></div><div class="l2-glove l2-glove-right"></div><div class="l2-scanner">ROS SCAN <b id="l2-scan">ALERTA</b></div></div>
+          <div class="l2-scene-label" id="l2-scene-label">CITOSOL · ESTRÉS OXIDATIVO</div>
+          <div class="l2-scene-message" id="l2-scene-message"><b>¡Alerta intracelular!</b><span>Una concentración excesiva de cobre puede favorecer reacciones redox y especies reactivas de oxígeno. Recorre la célula y activa sus defensas.</span></div>
+        </div>
+        <div class="l2-controls" id="l2-controls"><div class="l2-pad"><button id="l2-forward" aria-label="Avanzar">↑</button><div><button id="l2-left" aria-label="Izquierda">←</button><button id="l2-back" aria-label="Retroceder">↓</button><button id="l2-right" aria-label="Derecha">→</button></div></div><div><b>EXPLORA LA CÉLULA</b><small>WASD · Flechas · controles táctiles</small><small id="l2-move-hint">Avanza para localizar la primera defensa</small></div></div>
+        <section class="l2-quiz" id="l2-quiz" aria-hidden="true"><span id="l2-kicker">ESTACIÓN 01 · QUÍMICA REDOX</span><h2 id="l2-question">¿Por qué el cobre libre puede ser peligroso?</h2><div id="l2-options"></div><p id="l2-feedback" aria-live="polite">Selecciona una respuesta.</p><button id="l2-next" disabled>Activar defensa →</button></section>
+        <section class="l2-complete" id="l2-complete" aria-hidden="true"><div>✦</div><h2>¡Célula protegida!</h2><p>Has conectado el control del cobre, la defensa antioxidante y la eliminación del exceso metálico.</p><b>NIVEL 02 COMPLETADO</b><button id="l2-finish">Volver al Atlas →</button></section>
+      </div>
+      <footer class="l2-footer"><span>CU · REDOX · ROS</span><span>DEFENSA ANTIOXIDANTE INTRACELULAR</span><span>02 / 04</span></footer>
+    </section>
     <footer class="game-footer"><span>ATLAS BIOINORGÁNICO</span><span>CU · FE · HOMEOSTASIS</span><span id="game-progress-label">NIVEL 01 / 04</span></footer>
   </div>
 </section>\n\n    <section class="playground section-wrap" id="explora">
