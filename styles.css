@@ -484,3 +484,51 @@ body:before{background-image:radial-gradient(#8e604c .65px,transparent .65px);op
   .hero-bottom{left:24px;right:24px;bottom:18px;font-size:8px}
   .hero:after{width:110px;height:110px;right:0;top:15%;opacity:.42}
 }
+
+
+/* MINIJUEGO: segunda pantalla integrada al Atlas */
+#open-game{border:0;cursor:pointer;font:700 12px var(--sans)}
+.game-screen{display:none;position:fixed;inset:0;z-index:1000;overflow-y:auto;background:linear-gradient(135deg,#fff8f1,#f0d9c9 58%,#e8c6b1);color:#352820}
+.game-screen.is-open{display:block}
+.game-shell{max-width:1180px;min-height:100%;margin:0 auto;padding:22px clamp(18px,5vw,56px) 24px;display:flex;flex-direction:column}
+.game-header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(152,85,56,.18);padding-bottom:15px}
+.game-brand{font:800 12px var(--display);letter-spacing:.12em;color:#75432f}
+.game-close{border:1px solid #d9b49d;background:#fff8f1;color:#75432f;border-radius:30px;padding:10px 15px;font:700 11px var(--sans);cursor:pointer}
+.game-close span{margin-left:7px}
+.game-intro{max-width:760px;margin:32px auto 24px;text-align:center}
+.game-kicker{font-size:9px;font-weight:900;letter-spacing:.18em;color:#a45f40}
+.game-intro h2{font:800 clamp(35px,5vw,54px)/1.05 var(--display);letter-spacing:-.05em;margin:12px 0;color:#352820}
+.game-intro h2 em{font:italic 400 1.05em var(--serif);color:#a85d3c}
+.game-intro p{max-width:600px;margin:0 auto;color:#755d4e;font-size:14px;line-height:1.7}
+.game-layout{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px);align-items:center;flex:1}
+.cell-map{min-height:390px;display:grid;place-items:center;position:relative}
+.cell-membrane{width:min(100%,390px);aspect-ratio:1;border:2px solid rgba(177,106,69,.5);border-radius:48% 52% 55% 45%;background:radial-gradient(ellipse at 35% 30%,#fff8ef 0 18%,#efd5c2 19% 58%,#e7c0a7 59% 100%);box-shadow:inset 0 0 0 12px rgba(255,249,242,.38),0 20px 55px rgba(111,67,46,.1);position:relative;transform:rotate(-7deg)}
+.cell-nucleus{position:absolute;left:36%;top:33%;width:30%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d99977,#a85d3c);display:flex;align-items:center;justify-content:center;gap:3px;color:#fff8f1;font:800 28px var(--display);box-shadow:0 8px 25px rgba(139,75,53,.22);transform:rotate(7deg)}
+.cell-nucleus small{font-size:12px;align-self:center;margin-top:15px}
+.cell-organelle{position:absolute;min-width:52px;height:40px;padding:0 10px;border-radius:50%;background:#fff8f1;border:1px solid #d9b49d;color:#985538;display:grid;place-items:center;font:800 11px var(--display);box-shadow:0 5px 15px rgba(139,75,53,.1);transform:rotate(7deg)}
+.organelle-one{top:13%;left:42%}.organelle-two{right:9%;top:46%}.organelle-three{bottom:13%;left:43%}.organelle-four{left:8%;top:46%}
+.cell-dot{position:absolute;width:9px;height:9px;border-radius:50%;background:#bd7854;box-shadow:0 0 0 6px rgba(189,120,84,.12)}
+.dot-one{left:23%;top:23%}.dot-two{right:22%;top:27%}.dot-three{right:23%;bottom:22%}.dot-four{left:22%;bottom:23%}
+.cell-map-caption{position:absolute;bottom:0;font-size:9px;letter-spacing:.14em;font-weight:900;color:#98664d}
+.mission-card{background:rgba(255,250,245,.92);border:1px solid #dfbda7;border-radius:24px 9px 24px 9px;padding:clamp(22px,3vw,34px);box-shadow:0 20px 55px rgba(111,67,46,.09)}
+.mission-top{display:flex;justify-content:space-between;gap:10px;font-size:9px;letter-spacing:.13em;font-weight:900;color:#985538}
+.mission-track{height:6px;border-radius:8px;background:#f0dfd3;margin:13px 0 22px;overflow:hidden}
+.mission-track span{display:block;height:100%;width:25%;background:linear-gradient(90deg,#b66a45,#df9b78);transition:width .25s}
+.mission-symbol{width:52px;height:52px;border-radius:18px 7px 18px 7px;background:#f0d9c9;color:#985538;display:grid;place-items:center;font:800 20px var(--display);margin-bottom:17px}
+.mission-card h3{font:800 clamp(22px,3vw,29px)/1.2 var(--display);letter-spacing:-.035em;margin:0 0 9px;color:#352820}
+.mission-card>p{font-size:13px;line-height:1.7;color:#755d4e;margin:0 0 18px}
+.mission-options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mission-options button{min-height:54px;padding:12px;border:1px solid #dfc1ae;border-radius:12px;background:#fffaf5;color:#604333;text-align:left;font:700 12px/1.4 var(--sans);cursor:pointer;transition:background .15s,border-color .15s,transform .15s}
+.mission-options button:hover:not(:disabled){transform:translateY(-2px);border-color:#b66a45;background:#f8e9de}
+.mission-options button:disabled{cursor:default;opacity:1}
+.mission-options button.correct{background:#e6eee2;border-color:#8aab83;color:#365a39}
+.mission-options button.wrong{background:#f7e3dc;border-color:#c77b65;color:#843e32}
+.mission-feedback{min-height:68px;margin-top:15px;padding:13px 15px;border-left:3px solid #c17a55;background:#f8eee7;color:#6a4e3e;border-radius:0 10px 10px 0;font-size:12px;line-height:1.65}
+.game-next{width:100%;margin-top:14px;padding:14px 18px;border:0;border-radius:10px;background:#493025;color:#fff9f2;font:800 12px var(--sans);cursor:pointer}
+.game-next:disabled{opacity:.38;cursor:not-allowed}
+.game-footer{display:flex;justify-content:space-between;gap:15px;padding-top:22px;margin-top:24px;border-top:1px solid rgba(152,85,56,.18);font-size:8px;letter-spacing:.13em;font-weight:900;color:#98664d}
+.game-final{grid-column:1/-1;text-align:center;padding:28px 12px}
+.game-final strong{display:block;font:800 clamp(44px,8vw,68px)/1 var(--display);color:#a85d3c}
+.game-final span{display:block;margin-top:10px;color:#765747;font-size:13px;font-weight:700}
+@media(max-width:760px){.game-layout{grid-template-columns:1fr;gap:12px}.cell-map{min-height:245px}.cell-membrane{width:min(68vw,260px)}.cell-map-caption{bottom:-4px}.game-intro{margin:24px auto 16px}.mission-card{padding:21px}.game-footer{margin-top:18px}}
+@media(max-width:430px){.mission-options{grid-template-columns:1fr}.game-shell{padding:15px 14px 20px}.game-close{padding:9px 11px}.game-close span{font-size:10px}.cell-map{min-height:220px}}
