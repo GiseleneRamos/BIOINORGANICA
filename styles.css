@@ -406,3 +406,4 @@ body:before{background-image:radial-gradient(#8e604c .65px,transparent .65px);op
 .homeostasis-explainer ul{padding-left:20px}
 .homeostasis-explainer li+li{margin-top:9px}
 @media(max-width:750px){.homeostasis-learning{grid-template-columns:1fr}.homeostasis-video,.homeostasis-explainer{padding:22px}}
+\n\n/* QUIZ BIOINORGÁNICO: opciones y pantalla de resultados */\n.quiz-options{grid-template-columns:repeat(2,minmax(0,1fr))}\n.quiz-result-score{grid-column:1/-1;display:flex;align-items:baseline;gap:14px;padding:22px;border-radius:16px;background:#f2dfd1;color:#493025}\n.quiz-result-score strong{font:800 38px/1 var(--display);color:#985538}\n.quiz-result-score span{font-size:12px;font-weight:700}\n@media(max-width:600px){.quiz-options{grid-template-columns:1fr}.quiz-result-score{align-items:flex-start;flex-direction:column;gap:8px}}\n
