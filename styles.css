@@ -342,3 +342,18 @@ body:before{background-image:radial-gradient(#8e604c .65px,transparent .65px);op
 @media(max-width:600px){
  body{background-image:radial-gradient(ellipse at 0% 14%,rgba(198,110,80,.2) 0 13%,transparent 13.2%),radial-gradient(ellipse at 100% 47%,rgba(223,155,120,.2) 0 12%,transparent 12.2%),radial-gradient(ellipse at 0% 82%,rgba(182,106,69,.13) 0 13%,transparent 13.2%)}
 }
+
+
+/* HERRAMIENTAS PARA APRENDER MÁS — redox */
+.principle-card.redox-tool-card{display:flex;text-decoration:none;color:inherit;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.principle-card.redox-tool-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(92,52,34,.13)}
+.tool-cta{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:10px 14px;border-radius:30px;background:#493025;color:#fff9f2;font-size:11px;font-weight:800;letter-spacing:.02em;width:max-content}
+.learning-tools{margin-top:72px;padding:clamp(25px,4vw,48px);border:1px solid #dfbda7;border-radius:32px 12px 32px 12px;background:rgba(255,249,242,.76);box-shadow:0 16px 45px rgba(93,58,41,.07)}
+.tools-heading{max-width:720px;margin-bottom:30px}.tools-heading h3{font:800 clamp(30px,4vw,43px)/1.1 var(--display);letter-spacing:-.045em;margin:13px 0;color:#352820}.tools-heading p,.tool-feature p,.tool-notes p,.tools-example{color:#766258;line-height:1.85;font-size:14px}
+.tools-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px;align-items:stretch}
+.tool-feature,.tool-notes{padding:27px;border-radius:22px;background:#f2dfd1;border:1px solid #e1c1ac}.tool-feature{background:linear-gradient(145deg,#e9b08e,#f3d6c3)}.tool-notes{background:#fffaf5}
+.tool-label{font-size:9px;letter-spacing:.13em;font-weight:900;color:#985538}.tool-feature h4,.tool-notes h4{font:800 22px/1.2 var(--display);letter-spacing:-.03em;margin:14px 0;color:#352820}
+.tool-button{display:inline-block;margin:10px 0 12px;padding:13px 18px;background:#493025;color:#fff9f2;text-decoration:none;border-radius:28px;font-size:12px;font-weight:800}.tool-button:hover{background:#8b4934}.tool-feature small{display:block;color:#805e4d;font-size:11px;line-height:1.6}
+.tool-notes ul{padding-left:20px;color:#665044;font-size:13px;line-height:1.8}.tool-notes li+li{margin-top:10px}.tools-takeaway{padding:14px 17px;border-left:3px solid #b66a45;background:#f7e9df;border-radius:0 12px 12px 0}
+.tools-example{margin:22px 0 8px;padding:16px 19px;background:#ead2bd;border-radius:14px;color:#594034}.tools-reading a{color:#985538;font-size:12px;font-weight:800;text-underline-offset:4px}
+@media(max-width:750px){.tools-grid{grid-template-columns:1fr}.learning-tools{margin-top:55px;padding:23px}.tool-feature,.tool-notes{padding:22px}}
