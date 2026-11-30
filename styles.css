@@ -679,3 +679,52 @@ body:before{background-image:radial-gradient(#8e604c .65px,transparent .65px);op
 .carried-copper.visible{opacity:1;transform:scale(1);animation:copper-pulse 1.8s infinite}
 @keyframes copper-pulse{50%{box-shadow:0 0 0 12px #d28d5c18,0 0 30px #d28d5cbb}}
 @media(max-width:600px){.mission-options{grid-template-columns:1fr}.mission-option{min-height:46px}.carried-copper{bottom:25%}}
+
+
+/* Inmersión celular: volumen, profundidad y organelos con aspecto microscópico */
+.cell-world-scene{overflow:hidden;background:radial-gradient(ellipse at 48% 48%,#c18b72 0%,#8c5c57 34%,#493d4b 72%,#202b32 100%);box-shadow:inset 0 0 90px #17232b99}
+.cell-world-scene:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 34%,rgba(12,19,27,.52) 100%),linear-gradient(180deg,#f7d4b01c,transparent 45%,#1018204d)}
+.cell-membrane-outer{inset:-17% -7%;border-width:clamp(24px,4vw,48px);border-color:rgba(244,190,154,.24);box-shadow:inset 0 0 18px #ffe1c966,inset 0 0 0 5px #8d4f4566,0 0 55px #f3c29c24}
+.cell-membrane-outer:before,.cell-membrane-outer:after{content:"";position:absolute;inset:5px;border:5px dotted rgba(255,224,191,.24);border-radius:inherit}
+.cell-membrane-outer:after{inset:15px;border-width:2px;border-style:solid;opacity:.7}
+.membrane-label{position:absolute;left:8%;top:7%;font-size:7px;letter-spacing:.18em;color:#ffe1c1a8;white-space:nowrap}
+.cell-membrane-inner{border-width:1px;border-style:dashed;opacity:.65;box-shadow:0 0 30px #ffd5b51c}
+.cell-nucleus-bg{z-index:1;background:radial-gradient(ellipse at 34% 27%,#c29ca8 0%,#806c85 47%,#3d3c57 100%);border:10px solid #e2bca54d;box-shadow:inset 0 0 0 3px #42364b88,inset 0 0 45px #302b47,0 0 55px #d8a9a533}
+.cell-nucleus-bg:after{content:"";position:absolute;inset:12px;border:1px dashed #f0d4d166;border-radius:inherit}
+.cell-nucleus-bg b{position:absolute;bottom:15%;font-size:6px;letter-spacing:.14em;color:#f8e4d1a8}
+.nucleolus{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#f0c2b0,#986c80 72%);box-shadow:0 0 20px #f0c2b044;z-index:1}
+.organelle{filter:drop-shadow(0 10px 12px #17192366)}
+.mitochondria-one,.mitochondria-two{background:linear-gradient(145deg,#d18b67,#8a4e50 58%,#543a4a);border:3px solid #e8b38b88;box-shadow:inset 0 0 0 4px #552f3c88,inset 0 0 18px #f6c79c55,0 10px 30px #17192366}
+.mitochondria-one i,.mitochondria-two i{inset:8px;background:repeating-linear-gradient(90deg,transparent 0 9px,#f3c49b99 10px 12px,transparent 13px 19px);filter:drop-shadow(0 0 3px #ffdbb4)}
+.endoplasmic-reticulum{left:34%;top:34%;width:clamp(100px,17vw,190px);height:clamp(54px,9vw,94px);border:0;box-shadow:none;background:transparent;transform:rotate(-17deg)}
+.endoplasmic-reticulum:before,.endoplasmic-reticulum:after{content:"";position:absolute;left:0;right:0;height:18px;border:5px solid #a9a1a0;border-left-color:#e5c1a7;border-right-color:#8a7d91;border-radius:50%;box-shadow:0 5px 12px #241f3555}
+.endoplasmic-reticulum:before{top:12px;transform:rotate(12deg)}.endoplasmic-reticulum:after{top:38px;transform:rotate(-9deg)}
+.endoplasmic-reticulum i{position:absolute;width:8px;height:8px;border-radius:50%;background:#e4b28b;box-shadow:0 0 8px #f4d5ae;z-index:2}.endoplasmic-reticulum i:nth-child(1){left:20%;top:14px}.endoplasmic-reticulum i:nth-child(2){left:55%;top:42px}.endoplasmic-reticulum i:nth-child(3){right:12%;top:20px}
+.endoplasmic-reticulum b,.golgi-body b{position:absolute;bottom:-13px;left:0;color:#f4d7c0;font-size:6px;letter-spacing:.12em;white-space:nowrap}
+.golgi-body{right:12%;top:42%;width:74px;height:55px;border:0;box-shadow:none;background:transparent}
+.golgi-body:before,.golgi-body:after{content:"";position:absolute;left:4px;width:62px;height:11px;border-radius:50%;background:linear-gradient(90deg,#d9a38b,#9a718c);border:1px solid #f0c5ad88;box-shadow:0 5px 8px #201b3444}
+.golgi-body:before{top:8px;transform:rotate(10deg)}.golgi-body:after{top:25px;transform:rotate(-8deg)}
+.golgi-body i{position:absolute;top:40px;width:12px;height:9px;border-radius:50%;background:#c68b82}
+.ribosome{position:absolute;width:13px;height:10px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#f3d6a9,#a87562);box-shadow:0 0 8px #f0c39c77;z-index:2}
+.ribosome-a{left:56%;top:24%}.ribosome-b{left:24%;top:61%}.ribosome-c{right:27%;bottom:22%}
+.cytoskeleton{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.42}
+.cytoskeleton i{position:absolute;width:48%;height:2px;border-radius:100%;background:linear-gradient(90deg,transparent,#e6c2ac,#a9b5ad,transparent);filter:blur(.5px);transform:rotate(23deg)}
+.cytoskeleton i:nth-child(1){left:8%;top:37%}.cytoskeleton i:nth-child(2){right:4%;top:65%;transform:rotate(-28deg)}.cytoskeleton i:nth-child(3){left:30%;top:77%;transform:rotate(8deg)}.cytoskeleton i:nth-child(4){left:2%;top:17%;transform:rotate(62deg)}.cytoskeleton i:nth-child(5){right:12%;top:20%;transform:rotate(74deg)}.cytoskeleton i:nth-child(6){left:39%;top:53%;transform:rotate(-54deg)}
+.protein-cloud{display:flex;align-items:center;gap:5px;border-radius:42% 58% 54% 46%;padding:12px 16px;background:radial-gradient(circle at 30% 25%,#f4dbbd,#b78b7e 65%,#775c70);border:1px solid #f8e0c5aa;box-shadow:inset 0 0 13px #fff1d866,0 9px 20px #17192366,0 0 25px #f5d6b033}
+.protein-cloud:before,.protein-cloud:after{content:"";position:absolute;width:17px;height:17px;border-radius:50%;background:#d4a58e;border:1px solid #ffe1c5;box-shadow:0 0 8px #f4d4b588}
+.protein-cloud:before{left:-7px;top:5px}.protein-cloud:after{right:-5px;bottom:4px}
+.protein-fold{font:900 11px var(--display);color:#503849}.protein-cloud small{font-size:6px;letter-spacing:.08em;color:#604d58}
+.protein-b{background:radial-gradient(circle at 30% 25%,#eac6a4,#a76d59 68%,#68475a)}
+.protein-a{right:23%;bottom:25%;animation:protein-drift 5s ease-in-out infinite alternate}
+.protein-b{left:27%;bottom:22%;animation:protein-drift 6s ease-in-out infinite alternate-reverse}
+@keyframes protein-drift{to{translate:0 -7px;rotate:3deg}}
+.vesicle-one,.vesicle-two{border:2px solid #f4d8b0aa;box-shadow:inset 0 0 0 5px #a56d5c77,inset 0 0 14px #fff0ce66,0 7px 18px #17192366}
+.vesicle-one:after,.vesicle-two:after{content:"";position:absolute;inset:5px;border:1px dashed #fff0d599;border-radius:50%}
+.cell-particles i{width:3px;height:3px;box-shadow:0 0 7px 2px #ffd6a677}
+.cell-path{height:1px;bottom:8%;background:linear-gradient(90deg,transparent,#ffe0bd99,transparent);filter:drop-shadow(0 0 5px #ffd2a1)}
+.cell-world-scene .character{filter:drop-shadow(0 9px 8px #17192388)}
+.cell-world-scene .char-coat{box-shadow:inset 0 0 0 1px #fff9e9,0 4px 10px #24302b66}
+.cell-world-scene .char-backpack{border:2px solid #d4ae88;box-shadow:inset 0 0 0 3px #674d43}
+.carried-copper{z-index:9}
+.protein-b.active-protein{filter:drop-shadow(0 0 15px #f2c47e);scale:1.12}
+@media(max-width:650px){.endoplasmic-reticulum{left:25%;top:39%;scale:.8}.golgi-body{right:5%;top:46%;scale:.8}.cell-nucleus-bg{opacity:.88}.protein-a{right:15%;bottom:28%}.protein-b{left:18%;bottom:18%}}
