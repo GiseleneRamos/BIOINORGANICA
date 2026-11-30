@@ -131,6 +131,35 @@
       </div>
       <footer class="l3-footer"><span>MITOCONDRIA · COMPLEJO IV</span><span>CuA · HEMO a · HEMO a₃–CuB</span><span>03 / 04</span></footer>
     </section>
+
+    <section class="level-four-screen" id="level-four-screen" aria-hidden="true">
+      <header class="l4-header"><span>◈ ATLAS BIOINORGÁNICO</span><b>NIVEL 04 · DECODIFICA LA HUELLA ESPECTRAL</b><button id="l4-exit">× Salir</button></header>
+      <div class="l4-hud"><div><small>LOCALIZACIÓN</small><strong id="l4-phase">CÁMARA ESPECTROSCÓPICA CELULAR</strong></div><div><small>RECORRIDO</small><strong id="l4-progress">ESTACIÓN 1 · 0%</strong></div><div><small>ANÁLISIS</small><strong id="l4-status">MUESTRA SIN IDENTIFICAR</strong></div></div>
+      <div class="l4-stage">
+        <div class="l4-world" id="l4-world">
+          <div class="l4-membrane"></div><div class="l4-protein-cloud cloud-a"></div><div class="l4-protein-cloud cloud-b"></div>
+          <div class="l4-spectrometer"><div class="l4-beam"></div><div class="l4-sample" id="l4-sample"><b>Cu</b><small>centro metálico</small></div><div class="l4-detector"></div><span>SONDA DE LUZ · UV / VIS</span></div>
+          <div class="l4-spectrum-panel">
+            <div class="l4-spectrum-head"><b>SEÑAL DE ABSORCIÓN</b><span id="l4-spectrum-tag">MUESTRA A · SIN PROCESAR</span></div>
+            <svg viewBox="0 0 560 205" role="img" aria-label="Espectro de absorción ilustrativo con bandas en la región visible">
+              <defs><linearGradient id="l4-spectrum-fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e6a5d2" stop-opacity=".55"/><stop offset="1" stop-color="#e6a5d2" stop-opacity="0"/></linearGradient></defs>
+              <g class="l4-grid-lines"><path d="M48 20V170H535M48 55H535M48 95H535M48 135H535"/></g>
+              <path class="l4-spectrum-area" id="l4-spectrum-area" d="M48 160 C110 158 130 151 165 145 C205 135 210 70 255 62 C300 54 310 140 355 147 C410 155 465 158 535 160 L535 170 L48 170Z"/>
+              <path class="l4-spectrum-line" id="l4-spectrum-line" d="M48 160 C110 158 130 151 165 145 C205 135 210 70 255 62 C300 54 310 140 355 147 C410 155 465 158 535 160"/>
+              <text x="48" y="190">400</text><text x="275" y="190">550</text><text x="510" y="190">700</text><text x="8" y="15">A</text><text x="490" y="202">λ (nm)</text>
+            </svg>
+            <div class="l4-spectrum-note" id="l4-spectrum-note">Señal didáctica: compara la posición e intensidad de las bandas.</div>
+          </div>
+          <div class="l4-clue" id="l4-clue"><b>ESCÁNER ESPECTRAL</b><span>Avanza hasta la primera muestra para iniciar el análisis.</span></div>
+          <div class="l4-first-person"><div class="l4-reticle"></div><div class="l4-glove left"></div><div class="l4-glove right"></div><div class="l4-scanner">SPECTRA-SCAN <b id="l4-scan">BUSCANDO</b></div></div>
+          <div class="l4-particles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="l4-controls" id="l4-controls"><div class="l4-pad"><button id="l4-forward">↑</button><div><button id="l4-left">←</button><button id="l4-back">↓</button><button id="l4-right">→</button></div></div><div><b>EXPLORA LA CÁMARA DE ANÁLISIS</b><small>WASD · Flechas · controles táctiles</small><small id="l4-move-hint">Sigue el haz de luz hasta la primera muestra</small></div></div>
+        <section class="l4-quiz" id="l4-quiz" aria-hidden="true"><span id="l4-kicker">ESTACIÓN 01 · UV-VISIBLE</span><h2 id="l4-question">¿Qué información puede aportar una banda de absorción?</h2><div id="l4-options"></div><p id="l4-feedback" aria-live="polite">Selecciona una respuesta.</p><button id="l4-next" disabled>Interpretar siguiente señal →</button></section>
+        <section class="l4-complete" id="l4-complete" aria-hidden="true"><div>✧</div><h2>¡Huella espectral decodificada!</h2><p>Has relacionado absorción UV-visible, estado electrónico y respuesta EPR para interpretar el entorno de coordinación del cobre.</p><b>RUTA BIOINORGÁNICA COMPLETADA · 04 / 04</b><button id="l4-finish">Finalizar aventura →</button></section>
+      </div>
+      <footer class="l4-footer"><span>ESPECTROSCOPIA · COBRE</span><span>UV-VISIBLE · EPR · COORDINACIÓN</span><span>04 / 04</span></footer>
+    </section>
     <footer class="game-footer"><span>ATLAS BIOINORGÁNICO</span><span>CU · FE · HOMEOSTASIS</span><span id="game-progress-label">NIVEL 01 / 04</span></footer>
   </div>
 </section>\n\n    <section class="playground section-wrap" id="explora">
