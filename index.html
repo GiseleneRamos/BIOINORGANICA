@@ -57,14 +57,19 @@
       </div>
       <div class="walk-controls" id="walk-controls"><button id="walk-left" aria-label="Caminar a la izquierda">←</button><div><b>MOVERSE POR LA CÉLULA</b><small>Flechas · A / D</small></div><button id="walk-right" aria-label="Caminar a la derecha">→</button></div>
       <section class="challenge-panel" id="challenge-panel" aria-hidden="true">
-        <div class="challenge-heading"><span>ESTACIÓN 01 · PROTOCOLO CCS</span><h2>Entrega el cobre a <em>SOD1.</em></h2><p>El ion Cu⁺ debe llegar a la superóxido dismutasa 1. Selecciona la chaperona correcta y completa la transferencia antes de que termine el tiempo.</p></div>
-        <div class="transfer-lab">
-          <div class="copper-cargo"><span class="ion">Cu⁺</span><small>CARGA METÁLICA</small></div><div class="transfer-arrow">→</div>
-          <div class="carrier-options"><small>SELECCIONA LA CHAPERONA</small><div class="carrier-buttons"><button data-carrier="ATOX1"><b>ATOX1</b><span>Ruta secretora</span></button><button data-carrier="CCS"><b>CCS</b><span>Chaperona de SOD1</span></button><button data-carrier="TF"><b>Transferrina</b><span>Transporte de hierro</span></button></div></div>
-          <div class="transfer-arrow">→</div><button class="sod-target" id="sod-target" disabled><span>SOD1</span><small>APOENZIMA</small><i>◇</i></button>
+        <div class="challenge-heading"><span id="puzzle-kicker">ESTACIÓN 01 · DESAFÍO DE COLOR</span><h2 id="puzzle-title">Sigue la señal, <em>exploradora.</em></h2><p id="puzzle-description">Memoriza el color que señala la ruta hacia CCS. Cuando desaparezca, encuentra el mismo tono entre los cuadros cambiantes.</p></div>
+        <div class="color-game" id="color-game">
+          <div class="color-target"><small>RECUERDA ESTE COLOR</small><div id="target-swatch" class="target-swatch"></div><strong id="target-name">Menta</strong><span id="color-instruction">Observa…</span></div>
+          <div class="pastel-grid" id="pastel-grid" aria-label="Cuadrícula de colores"></div>
+          <div class="puzzle-status" id="puzzle-status" aria-live="polite">La señal aparecerá en un instante.</div>
         </div>
-        <div class="challenge-status" id="challenge-status" aria-live="polite">Primero identifica la chaperona. Después activa SOD1 para completar la entrega.</div>
-      </section>
+        <div class="memory-game" id="memory-game" hidden>
+          <div class="memory-topline"><span>MEMORAMA INTRACELULAR</span><b id="memory-pairs">0 / 4 parejas</b></div>
+          <p>Encuentra las cuatro parejas: relaciona cada componente con su símbolo o función.</p>
+          <div class="memory-grid" id="memory-grid"></div>
+          <div class="puzzle-status" id="memory-status" aria-live="polite">Voltea dos cartas para encontrar una pareja.</div>
+        </div>
+      </section>>
       <section class="mission-overlay" id="mission-overlay" aria-hidden="true"><div class="mission-modal" id="mission-modal"></div></section>
     </main>
     <footer class="game-footer"><span>ATLAS BIOINORGÁNICO</span><span>CU · FE · HOMEOSTASIS</span><span id="game-progress-label">NIVEL 01 / 04</span></footer>
